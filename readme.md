@@ -12,7 +12,7 @@ Q1-  Annual Personal Income Tax Progressive Slab Calculator
         Sample Output
         Base Tax       : Rs 100000.00 Cess (4%)      : Rs 4000.00 Total Tax      : Rs 104000.00 Net Take-Home  : Rs 1296000.00
 
-Q2- 2. Freight Cargo Multi-Zone Distance and Hazard Tariff
+Q2-  Freight Cargo Multi-Zone Distance and Hazard Tariff
         Scenario
         At Continental Haulage, dispatchers price shipments using destination zone ('N' = North Rs 12/kg, 'S' = South Rs 15/kg, 'E' = East Rs 18/kg, 'W' = West Rs 14/kg). Shipments weighing over 50 kg carry a 10% heavy-load handling fee, and hazardous cargo adds a flat Rs 500.00 safety escort surcharge. Finally, priority overnight service multiplies the combined charge by 1.25.
         Calculate the full tariff for a 60 kg hazardous priority shipment heading to Zone 'E'.

@@ -15,8 +15,9 @@ import java.util.*;
 public class taxcalculator{
     public static void main(String[] args){
             Scanner sc =new Scanner(System.in);
-            System.out.println("Enter Annual Taxable income:");
-            double income=sc.nextDouble();
+            /*System.out.println("Enter Annual Taxable income:");
+            double income=sc.nextDouble();*/
+            double income=1400000;
             double basetax=0;
             if(income<=300000){
                 basetax=0;
