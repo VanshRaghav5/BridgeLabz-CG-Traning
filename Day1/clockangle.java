@@ -1,3 +1,4 @@
+package Day1;
 /*Clock Angle Between Hour and Minute Hands
         Scenario
         At Heritage Clockmakers, apprentice Karan checks the accuracy of large lobby analog clocks by calculating the smaller angle in degrees between the hour hand and the minute hand at any given time (such as 3:30).
