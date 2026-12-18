@@ -10,11 +10,15 @@
         Current Date: 28-02-2024
         Sample Output
         Next Date: 29-02-2024 */
+import java.util.*;
 public class rollovercalculator {
     public static void main(String[] args){
-        int day=28;
-        int month=2;
-        int year=2024;
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter Date (DD-MM-YYYY): ");
+        String[] date=sc.next().split("-");
+        int day=Integer.parseInt(date[0]);
+        int month=Integer.parseInt(date[1]);
+        int year=Integer.parseInt(date[2]);
         boolean leapyear=(year %4==0 && year%100!=0)&&(year%400==0);
         int maxdays;
         if(month==4||month==6||month==9||month==11){
