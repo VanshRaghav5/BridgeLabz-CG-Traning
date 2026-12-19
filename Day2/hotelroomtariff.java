@@ -11,6 +11,58 @@ package Day2;
         Room: 'D' | Nights: 3 | Peak Season: Yes | Weekend: Yes | Breakfast: Yes
         Sample Output
         Nightly Rate : Rs 5850.00 3-Night Total: Rs 17550.00 */
+import java.util.*;
 public class hotelroomtariff {
-    
+    public static void main(String[] args){
+        //initialize scanner for user input
+        Scanner sc=new Scanner(System.in);
+        //take user input
+        System.out.println("Enter Room Type: ");
+        char room=sc.next().charAt(0);
+        System.out.println("Enter the number of nights: ");
+        int nights=sc.nextInt();
+        System.out.println("Peak Season : ");
+        //take user input in string format as Yes or No
+        String peak=sc.next();
+        //convert User input from Yes or No into boolean true and false
+        boolean peakseason=peak.equalsIgnoreCase("yes");
+
+        System.out.println("Weekend Stay : ");
+        String weekend=sc.next();
+        boolean weekendstay=weekend.equalsIgnoreCase("yes");
+
+        System.out.println("Breakfast Included : ");
+        String breakfast=sc.next();
+        boolean breakfastinclude=breakfast.equalsIgnoreCase("yes");
+
+        double basecharge=0;
+//Check for room type and initialize basecharge firstly
+// check room type and peak season, weekend and breakfast seperately to avoid duplication of if else statements
+        if(room=='S'){
+            basecharge=2500;
+            
+        }
+        else if(room=='D'){
+            basecharge=4000;
+            
+        }
+        else if(room=='U'){
+            basecharge=7000;
+            
+        }
+    //initialize your base charge as night charge
+        double nightlycharge=basecharge;
+    //then check for peak season, weekend, and breakfast 
+        if(peakseason){
+            nightlycharge*=1.25;
+        }
+        if(weekendstay){
+            nightlycharge+=500;
+        }
+        if(breakfastinclude){
+            nightlycharge+=350;
+        }
+        double totalcharge=nightlycharge*nights;
+        System.out.printf("Nightly rate : Rs %.2f%n %d-Night Total: Rs %.2f%n", nightlycharge,nights,totalcharge);
+    }
 }
