@@ -6,7 +6,7 @@ Daily Java practice from the BridgeLabz Campus Go (CG) training program. Each da
 
 - Language: Java
 - Training Dates: 18 December 2026 and 19 December 2026
-- Questions Solved: 6 out of 7 assigned (Day 1: 4 of 4, Day 2: 2 of 3)
+- Questions Solved: 7 out of 7 assigned (Day 1: 4 of 4, Day 2: 3 of 3)
 
 Repository link: [VanshRaghav5/BridgeLabz-CG-Traning](https://github.com/VanshRaghav5/BridgeLabz-CG-Traning)
 
@@ -128,7 +128,7 @@ Smaller Hand Angle at 3:30 -> 75.0 degrees
 
 ## Day 2 — 19 December 2026
 
-Questions solved on this day: 2 (1 pending)
+Questions solved on this day: 3
 
 ### 5. Loan Approval Risk Screener
 
@@ -207,13 +207,11 @@ Estimate the 3-night total bill for a Peak-season Weekend Deluxe room with break
 
 **Sample Input:** Room: `D`, Nights: `3`, Peak Season: `Yes`, Weekend: `Yes`, Breakfast: `Yes`
 
-**Expected Output:**
+**Sample Output:**
 ```
 Nightly Rate: Rs 5850.00
 3-Night Total: Rs 17550.00
 ```
-
-> **Status:** This file currently contains the problem description and class declaration only. The executable implementation is still pending.
 
 ---
 
@@ -243,6 +241,9 @@ java Day2.loanapprovalriskscreener
 
 javac Day2\rootnatureandvaluefinder.java
 java Day2.rootnatureandvaluefinder
+
+javac Day2\hotelroomtariff.java
+java Day2.hotelroomtariff
 ```
 
 ## Author
