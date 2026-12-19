@@ -24,19 +24,7 @@ public class cargotariff {
         double Weight=60;
         Boolean Hazardous=true;
         Boolean Priority=true;  
-        double rate=0;
-        if(Zone=='N'){
-            rate=12;
-        }
-        else if(Zone=='S'){
-            rate=15;
-        }
-        else if(Zone=='E'){
-            rate=18;
-        }
-        else if(Zone=='W'){
-            rate=14;
-        }
+        double rate=(Zone=='N')?12:(Zone=='S')?15:(Zone=='E')?18:(Zone=='W')?14:0;
         double basecharge=Weight*rate;
         double surcharge= Weight>50?basecharge*0.1:0;
         double hazardous= Hazardous?500:0;

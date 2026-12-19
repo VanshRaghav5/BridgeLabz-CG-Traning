@@ -19,21 +19,11 @@ public class taxcalculator{
             /*System.out.println("Enter Annual Taxable income:");
             double income=sc.nextDouble();*/
             double income=1400000;
-            double basetax=0;
-            if(income<=300000){
-                basetax=0;
-            }
-            else if(income>300000 && income<=700000){
-                basetax=(income-300000)*0.05;
-            }
+            double basetax = (income <= 300000) ? 0
+                    : (income <= 700000) ? (income - 300000) * 0.05
+                    : (income <= 1200000) ? 20000 + (income - 700000) * 0.1
+                    : 20000 + 50000 + (income - 1200000) * 0.15;
             
-            else if(income>700000 && income<=1200000){
-                basetax=20000+(income-700000)*0.1;
-            }
-            
-            else if(income>1200000){
-                basetax=20000+50000+(income-1200000)*0.15;
-            }
             double cess=basetax*0.04;
             double total_tax=basetax+cess;
             double net_take_home=income-total_tax;

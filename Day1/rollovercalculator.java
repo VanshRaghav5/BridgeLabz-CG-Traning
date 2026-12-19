@@ -21,16 +21,7 @@ public class rollovercalculator {
         int month=Integer.parseInt(date[1]);
         int year=Integer.parseInt(date[2]);
         boolean leapyear=(year %4==0 && year%100!=0)&&(year%400==0);
-        int maxdays;
-        if(month==4||month==6||month==9||month==11){
-            maxdays=30;
-        }
-        else if(month==2){
-            maxdays=leapyear?29:28;
-        }
-        else{
-            maxdays=31;
-        }
+        int maxdays=(month==4||month==6||month==9||month==11)?30:(month==2)?(leapyear?29:28):31; 
         day++;
         if(day>maxdays){
             day=1;
