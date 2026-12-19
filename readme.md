@@ -1,240 +1,92 @@
 # BridgeLabz CG Training
 
-A collection of Java practice programs completed during the BridgeLabz Campus Go (CG) training. The repository currently contains two days of exercises covering input/output, arithmetic, conditional logic, progressive calculations, loops, and date/time handling.
+Daily Java practice from the BridgeLabz Campus Go (CG) training program. Each day's folder holds the exercises attempted on that date, with every program solving one scenario-style problem statement on its own.
 
 ## Repository Overview
 
-| Item | Details |
-|---|---|
-| Repository | [VanshRaghav5/BridgeLabz-CG-Traning](https://github.com/VanshRaghav5/BridgeLabz-CG-Traning) |
-| Language | Java |
-| Training Period | 18 December 2026 - 19 December 2026 |
-| Total Exercises | 7 |
-| Implemented Programs | 6 |
-| Practice Skeleton | 1 |
+- Language: Java
+- Training Dates: 18 December 2026 and 19 December 2026
+- Questions Solved: 6 out of 7 assigned (Day 1: 4 of 4, Day 2: 2 of 3)
 
-## Day 1 - 18 December 2026
+Repository link: [VanshRaghav5/BridgeLabz-CG-Traning](https://github.com/VanshRaghav5/BridgeLabz-CG-Traning)
 
-### 1. Annual Personal Income Tax Calculator
+---
 
-**File:** [Day1/taxcalculator.java](./Day1/taxcalculator.java)
+## Day 1 — 18 December 2026
 
-Calculates annual tax using India's progressive tax bands and adds a 4% health-and-education cess.
+Questions solved on this day: 4
 
-| Taxable Income Band | Tax Rate |
-|---|---:|
-| Rs 0 - Rs 300,000 | 0% |
-| Rs 300,001 - Rs 700,000 | 5% |
-| Rs 700,001 - Rs 1,200,000 | 10% |
-| Above Rs 1,200,000 | 15% |
+### Annual Personal Income Tax Calculator
 
-**Sample input:** Rs 1,400,000
+File: [Day1/taxcalculator.java](./Day1/taxcalculator.java)
 
-**Calculated result:**
+Estimates annual tax under a four-band progressive schedule and adds a 4% health-and-education cess. Income up to Rs 3,00,000 is tax-free, the next Rs 4,00,000 slab pays 5%, the slab up to Rs 12,00,000 pays 10%, and everything above that pays 15%.
 
-```text
-Base Tax: Rs 100000.0
-Cess (4%): Rs 4000.0
-Total Tax: Rs 104000.0
-Net Take-Home Income: Rs 1296000.0
-```
+For a taxable income of Rs 14,00,000 the program prints a base tax of Rs 1,00,000, a cess of Rs 4,000, a total tax of Rs 1,04,000, and a net take-home income of Rs 12,96,000.
 
-### 2. Freight Cargo Tariff Calculator
+### Freight Cargo Tariff Calculator
 
-**File:** [Day1/cargotariff.java](./Day1/cargotariff.java)
+File: [Day1/cargotariff.java](./Day1/cargotariff.java)
 
-Calculates a freight tariff by combining the selected zone rate, weight-based heavy-load surcharge, hazardous cargo fee, and optional priority multiplier.
+Prices a shipment from its destination zone rate (North Rs 12/kg, South Rs 15/kg, East Rs 18/kg, West Rs 14/kg), a 10% heavy-load fee above 50 kg, a flat Rs 500 hazardous-cargo escort fee, and a 1.25 priority multiplier for overnight service.
 
-| Zone | Rate per kg |
-|---|---:|
-| N - North | Rs 12 |
-| S - South | Rs 15 |
-| E - East | Rs 18 |
-| W - West | Rs 14 |
+For a 60 kg hazardous priority shipment to Zone E it prints a zone base of Rs 1,080, a heavy fee of Rs 108, an escort fee of Rs 500, and a priority total of Rs 2,110.
 
-Additional rules:
+### Calendar Next-Day Rollover Calculator
 
-- Shipments above 50 kg receive a heavy-load fee of 10% of the zone base charge.
-- Hazardous cargo receives a flat Rs 500 fee.
-- Priority shipments multiply the combined charge by 1.25.
+File: [Day1/rollovercalculator.java](./Day1/rollovercalculator.java)
 
-**Sample input:** Zone `E`, weight `60 kg`, hazardous `Yes`, priority `Yes`
+Reads a date in `DD-MM-YYYY` and prints the next calendar date, rolling over 30-day and 31-day months, leap-aware February, and 31 December into 1 January of the next year. Entering `28-02-2024` prints `29-02-2024`.
 
-**Calculated result:**
+### Clock Angle Calculator
 
-```text
-Zone Base Charge: Rs 1080.0
-Heavy Fee: Rs 108.0
-Hazard Escort Fee: Rs 500.0
-Priority Total: Rs 2110.0
-```
+File: [Day1/clockangle.java](./Day1/clockangle.java)
 
-### 3. Calendar Next-Day Rollover Calculator
+Finds the smaller angle between the hour and minute hands of an analog clock. The minute hand moves 6 degrees per minute and the hour hand moves 30 degrees per hour plus 0.5 degrees per minute; the result is folded into the 0-180 degree range. Entering `3:30` prints 75.0 degrees.
 
-**File:** [Day1/rollovercalculator.java](./Day1/rollovercalculator.java)
+---
 
-Accepts a date in `DD-MM-YYYY` format and prints the next calendar date. It handles 30-day months, 31-day months, February, and December-to-January rollover.
+## Day 2 — 19 December 2026
 
-**Sample input:** `28-02-2024`
+Questions solved on this day: 2 (1 pending)
 
-**Sample output:**
+### Loan Approval Risk Screener
 
-```text
-Next Date: 29-02-2024
-```
+File: [Day2/loanapprovalriskscreener.java](./Day2/loanapprovalriskscreener.java)
 
-### 4. Clock Angle Calculator
+Screens a loan application from three numbers: credit score, annual income, and debt-to-income ratio. A score below 600 is rejected outright, a score of 750 or more with debt at most 40% is approved at the Prime 9.0% rate, a score of 600-749 with debt at most 35% and income of at least Rs 4,00,000 is approved at the Standard 11.5% rate, and anything else goes to manual review.
 
-**File:** [Day1/clockangle.java](./Day1/clockangle.java)
+For a score of 780, income of Rs 9,00,000, and a debt ratio of 32% it prints `Approved (Prime 9.0%)`.
 
-Calculates the smaller angle between the hour and minute hands of an analog clock.
+### Quadratic Roots and Nature Finder
 
-- Minute hand: `6 degrees per minute`
-- Hour hand: `30 degrees per hour + 0.5 degrees per minute`
-- Final angle: smaller angle in the range `0 - 180 degrees`
+File: [Day2/rootnatureandvaluefinder.java](./Day2/rootnatureandvaluefinder.java)
 
-**Sample input:** `3:30`
+Solves `ax² + bx + c = 0` by computing the discriminant. A positive discriminant prints two real roots, zero prints one repeated root, and a negative discriminant reports complex roots with no real values. It also guards against `a = 0` input.
 
-**Sample output:**
+For coefficients 1, -5, and 6 it prints a discriminant of 1.00 with roots 3.00 and 2.00.
 
-```text
-Smaller Hand Angle at 3:30 -> 75.0 degrees
-```
+### Hotel Room Tariff Calculator (pending)
 
-## Day 2 - 19 December 2026
+File: [Day2/hotelroomtariff.java](./Day2/hotelroomtariff.java)
 
-### 5. Loan Approval Risk Screener
+The exercise prices a hotel bill from room tier (Standard Rs 2,500, Deluxe Rs 4,000, Suite Rs 7,000), a 25% peak-season uplift, Rs 500 per weekend night, and Rs 350 per breakfast night, multiplied by the number of nights. A peak-season weekend Deluxe booking with breakfast over 3 nights should total Rs 17,550.
 
-**File:** [Day2/loanapprovalriskscreener.java](./Day2/loanapprovalriskscreener.java)
+The file currently holds only the problem statement and an empty class, so the implementation is still to be written.
 
-Classifies a loan application using credit score, annual income, and debt-to-income ratio.
-
-| Priority | Applicant Criteria | Decision |
-|---|---|---|
-| 1 | Credit score below 600 | Rejected |
-| 2 | Credit score at least 750 and debt ratio at most 40% | Approved (Prime 9.0%) |
-| 3 | Credit score 600-749, debt ratio at most 35%, and income at least Rs 400,000 | Approved (Standard 11.5%) |
-| 4 | All remaining combinations | Manual Review Required |
-
-**Sample input:** Score `780`, income `Rs 900000`, debt ratio `32%`
-
-**Sample output:**
-
-```text
-Loan Decision: Approved (Prime 9.0%)
-```
-
-### 6. Quadratic Roots and Nature Finder
-
-**File:** [Day2/rootnatureandvaluefinder.java](./Day2/rootnatureandvaluefinder.java)
-
-Accepts coefficients `a`, `b`, and `c` for `ax² + bx + c = 0`, calculates the discriminant, and determines the nature of the roots.
-
-| Discriminant | Root Nature |
-|---|---|
-| Greater than 0 | Two real roots |
-| Equal to 0 | One repeated real root |
-| Less than 0 | Complex / no real roots |
-
-**Sample coefficients:** `a = 1`, `b = -5`, `c = 6`
-
-**Sample output:**
-
-```text
-Discriminant: 1.00 | Nature: Two Real Roots
-Root 1: 3.00
-Root 2: 2.00
-```
-
-### 7. Hotel Room Tariff Calculator
-
-**File:** [Day2/hotelroomtariff.java](./Day2/hotelroomtariff.java)
-
-The problem statement for this exercise defines the following room and surcharge rules:
-
-| Room Type | Base Nightly Rate |
-|---|---:|
-| S - Standard | Rs 2,500 |
-| D - Deluxe | Rs 4,000 |
-| U - Suite | Rs 7,000 |
-
-Additional charges:
-
-- Peak season: 25% uplift on the room base rate
-- Weekend: Rs 500 per night
-- Breakfast: Rs 350 per night
-- Multiply the final nightly rate by the number of nights
-
-**Sample case:** Deluxe room, 3 nights, peak season, weekend, breakfast
-
-**Expected total:**
-
-```text
-Nightly Rate: Rs 5850.00
-3-Night Total: Rs 17550.00
-```
-
-> **Status:** This file currently contains the problem description and class declaration only. The executable implementation is still pending.
-
-## Repository Structure
-
-```text
-BridgeLabz-CG-Traning/
-├── Day1/
-│   ├── cargotariff.java
-│   ├── clockangle.java
-│   ├── rollovercalculator.java
-│   └── taxcalculator.java
-├── Day2/
-│   ├── hotelroomtariff.java
-│   ├── loanapprovalriskscreener.java
-│   └── rootnatureandvaluefinder.java
-└── readme.md
-```
+---
 
 ## How to Run
 
-Run each program from the repository root.
+Compile and run any exercise from the repository root, replacing the folder and class name as needed:
 
 ```powershell
 javac Day1\taxcalculator.java
 java Day1.taxcalculator
 ```
 
-Replace the class name and folder with the exercise you want to run.
-
-```powershell
-javac Day1\cargotariff.java
-java Day1.cargotariff
-
-javac Day1\rollovercalculator.java
-java Day1.rollovercalculator
-
-javac Day1\clockangle.java
-java Day1.clockangle
-
-javac Day2\loanapprovalriskscreener.java
-java Day2.loanapprovalriskscreener
-
-javac Day2\rootnatureandvaluefinder.java
-java Day2.rootnatureandvaluefinder
-```
-
-## Concepts Practiced
-
-- Java packages and `main` methods
-- `Scanner`-based console input
-- Arithmetic expressions and formatted output
-- Ternary and nested conditional expressions
-- Progressive slab calculations
-- Discriminant-based logic
-- Leap-year and date rollover rules
-- Analog clock angle calculations
-- Loan risk classification
-- Ternary decision-making and priority-based rules
+The remaining programs follow the same pattern: `Day1.cargotariff`, `Day1.rollovercalculator`, `Day1.clockangle`, `Day2.loanapprovalriskscreener`, and `Day2.rootnatureandvaluefinder`.
 
 ## Author
 
-**Vansh Raghav**
-
-- GitHub: [@VanshRaghav5](https://github.com/VanshRaghav5)
+Vansh Raghav — [@VanshRaghav5](https://github.com/VanshRaghav5)
