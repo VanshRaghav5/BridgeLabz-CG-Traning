@@ -16,19 +16,28 @@ import java.util.*;
 public class cargotariff {
     public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
-        /*String Zone=sc.nextLine();
+        //Take user input values
+        char Zone=sc.next().charAt(0);
+
         double Weight=sc.nextDouble();
-        String Hazardous=sc.nextLine();
-        String Priority=sc.nextLine();*/
-        char Zone='E';
-        double Weight=60;
-        Boolean Hazardous=true;
-        Boolean Priority=true;  
+
+        String Hazard=sc.next();
+        //convert String Yes and No into Boolean true and false
+        boolean Hazardous=Hazard.equalsIgnoreCase("yes");
+
+        String p=sc.next();
+        boolean Priority=p.equalsIgnoreCase("yes");
+        //check for zone and their rates using ternery operator
         double rate=(Zone=='N')?12:(Zone=='S')?15:(Zone=='E')?18:(Zone=='W')?14:0;
+        //calculate basecharge by multiplying weight of cargo with zone rate
         double basecharge=Weight*rate;
+        //add surcharge of 10% if weight of cargo exceeds 50 otherwise no surcharge
         double surcharge= Weight>50?basecharge*0.1:0;
+        //add hazardous charge is the cargo being shipped is hazardous then add 500 for it
         double hazardous= Hazardous?500:0;
+        //calculate total charge
         double total=basecharge+surcharge+hazardous;
+        // check if the cargo needs to be sent in priority basis if yes then add priority charge of by multiplying total charge with 1.25
         double priority=Priority?total*1.25:total;
         System.out.println("Zone Base Charge: "+ "Rs "+ basecharge);
         System.out.println("Heavy Fee: "+ "Rs "+ surcharge);

@@ -1,12 +1,12 @@
 # BridgeLabz CG Training
 
-Daily Java practice from the BridgeLabz Campus Go (CG) training program. Each day's folder holds the exercises attempted on that date, with every program solving one scenario-style problem statement on its own.
+Daily Java practice from the BridgeLabz CG training program. Each day's folder holds the exercises attempted on that date, with every program solving one scenario-style problem statement on its own.
 
 ## Repository Overview
 
 - Language: Java
 - Training Dates: 18 December 2026 and 19 December 2026
-- Questions Solved: 7 out of 7 assigned (Day 1: 4 of 4, Day 2: 3 of 3)
+- Questions Solved: 8 out of 8 assigned (Day 1: 4 of 4, Day 2: 4 of 4)
 
 Repository link: [VanshRaghav5/BridgeLabz-CG-Traning](https://github.com/VanshRaghav5/BridgeLabz-CG-Traning)
 
@@ -128,7 +128,7 @@ Smaller Hand Angle at 3:30 -> 75.0 degrees
 
 ## Day 2 — 19 December 2026
 
-Questions solved on this day: 3
+Questions solved on this day: 4
 
 ### 5. Loan Approval Risk Screener
 
@@ -213,6 +213,31 @@ Nightly Rate: Rs 5850.00
 3-Night Total: Rs 17550.00
 ```
 
+### 8. Warehouse Rectangle Overlap Checker
+
+**File:** [Day2/overlaprectanglechecker.java](./Day2/overlaprectanglechecker.java)
+
+Detects whether two axis-aligned rectangles overlap and computes the overlapping area.
+
+**Problem Description:**
+
+At MegaBay Storage, floor planner Sanjay verifies whether two reserved rectangular floor zones overlap on the ground map. Zone 1 spans bottom-left (0,0) to top-right (5,5), while Zone 2 spans (3,3) to (8,8). Two rectangles fail to overlap only when one sits completely left, right, above, or below the other.
+
+Check both zones and also report the overlapping area in square meters if they collide.
+
+**Overlap Detection Rules:**
+- Overlap width = min(x2, x4) - max(x1, x3)
+- Overlap height = min(y2, y4) - max(y1, y3)
+- Overlap exists when width > 0 AND height > 0
+- Overlap area = width × height
+
+**Sample Input:** Zone 1: `(0,0) to (5,5)`, Zone 2: `(3,3) to (8,8)`
+
+**Sample Output:**
+```
+Zones Overlap: Yes | Overlap Area: 4 sq.m
+```
+
 ---
 
 ## How to Run
@@ -244,6 +269,9 @@ java Day2.rootnatureandvaluefinder
 
 javac Day2\hotelroomtariff.java
 java Day2.hotelroomtariff
+
+javac Day2\overlaprectanglechecker.java
+java Day2.overlaprectanglechecker
 ```
 
 ## Author

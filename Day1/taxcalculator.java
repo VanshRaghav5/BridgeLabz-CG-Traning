@@ -16,16 +16,19 @@ import java.util.*;
 public class taxcalculator{
     public static void main(String[] args){
             Scanner sc =new Scanner(System.in);
-            /*System.out.println("Enter Annual Taxable income:");
-            double income=sc.nextDouble();*/
-            double income=1400000;
+            //User input income
+            System.out.println("Enter Annual Taxable income:");
+            double income=sc.nextDouble();
+            //check for base tax value for all the required  conditions using ternery operator
             double basetax = (income <= 300000) ? 0
                     : (income <= 700000) ? (income - 300000) * 0.05
                     : (income <= 1200000) ? 20000 + (income - 700000) * 0.1
                     : 20000 + 50000 + (income - 1200000) * 0.15;
-            
+            //calculate cess by multiplying base tax by 0.04
             double cess=basetax*0.04;
+            //calculate total tax by adding cess amount into base tax
             double total_tax=basetax+cess;
+            //calculate total amount that will be taken home by finding the difference between income and total tax
             double net_take_home=income-total_tax;
             System.out.println("Base Tax: " + "Rs " +basetax);
             System.out.println("Cess (4%): " +"Rs "+cess);

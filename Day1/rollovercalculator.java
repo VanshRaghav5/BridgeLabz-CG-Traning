@@ -15,18 +15,24 @@ import java.util.*;
 public class rollovercalculator {
     public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
+        //take date as input in format DD-MM-YYYY
         System.out.println("Enter Date (DD-MM-YYYY): ");
+        //use .split function to split date into DD , MM , YYYY
         String[] date=sc.next().split("-");
+        //Store all three in different variable
         int day=Integer.parseInt(date[0]);
         int month=Integer.parseInt(date[1]);
         int year=Integer.parseInt(date[2]);
+        //check if the year is leap year or not and store it in a boolean value 
         boolean leapyear=(year %4==0 && year%100!=0)&&(year%400==0);
+        //handle both types of months 31 days month and 30 days month and also handle leap year for month 2(feburary)
         int maxdays=(month==4||month==6||month==9||month==11)?30:(month==2)?(leapyear?29:28):31; 
         day++;
+        //if day input by user is greater than total number of days in month then rollover to next month and convert day in 1
         if(day>maxdays){
             day=1;
             month++;
-        
+        //if user input month is greater than 12 then rollover to next year and convert month into 1
          if(month >12){
             month=1;
             year++;
