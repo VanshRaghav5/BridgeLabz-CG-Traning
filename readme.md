@@ -5,10 +5,14 @@ Daily Java practice from the BridgeLabz CG training program. Each day's folder h
 ## Repository Overview
 
 - Language: Java
-- Training Dates: 18 December 2026, 19 December 2026, 21 December 2026, 22 December 2026, 23 December 2026, 24 December 2026, 28 December 2026, 29 December 2026, 30 December 2026, and 31 December 2026
+- Training Dates: 18 December 2026, 19 December 2026, 20 December 2026, 21 December 2026, 22 December 2026, 23 December 2026, 24 December 2026, 28 December 2026, 29 December 2026, 30 December 2026, and 31 December 2026
 - Questions Solved: 23 out of 23 assigned (Day 1: 4 of 4, Day 2: 4 of 4, Day 3: 4 of 4, Day 4: 3 of 3, Day 5: 3 of 3, Day 6: 5 of 5)
 
 ## EJET Practice.AI Activities
+
+### Practice Test — 20 December 2026
+
+Took a practice test on EJET Practice.AI.
 
 ### Review — 28 December 2026
 
