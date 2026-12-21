@@ -36,7 +36,7 @@ public class overlaprectanglechecker {
         if(width>0 && height>0){
             //compute area using width*height
             int area=width*height;
-            System.out.printf("Zone overlap: Yes | Overlap Area: "+area+" sq.m");
+            System.out.println("Zone overlap: Yes | Overlap Area: "+area+" sq.m");
         }
         else{
             System.out.println("Zones overlap: No");

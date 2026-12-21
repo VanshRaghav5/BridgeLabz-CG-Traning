@@ -5,8 +5,8 @@ Daily Java practice from the BridgeLabz CG training program. Each day's folder h
 ## Repository Overview
 
 - Language: Java
-- Training Dates: 18 December 2026 and 19 December 2026
-- Questions Solved: 8 out of 8 assigned (Day 1: 4 of 4, Day 2: 4 of 4)
+- Training Dates: 18 December 2026, 19 December 2026, and 21 December 2026
+- Questions Solved: 9 out of 9 assigned (Day 1: 4 of 4, Day 2: 4 of 4, Day 3: 1 of 1)
 
 Repository link: [VanshRaghav5/BridgeLabz-CG-Traning](https://github.com/VanshRaghav5/BridgeLabz-CG-Traning)
 
@@ -240,6 +240,39 @@ Zones Overlap: Yes | Overlap Area: 4 sq.m
 
 ---
 
+## Day 3 — 21 December 2026
+
+Questions solved on this day: 1
+
+### 9. Smart Thermostat Seasonal Energy Mode Selector
+
+**File:** [Day3/energymodeselector.java](./Day3/energymodeselector.java)
+
+Selects an air-conditioning mode by season and indoor temperature.
+
+**Problem Description:**
+
+At GreenTower Offices, the facility panel selects an air-conditioning mode from the season (`S` for Summer, `W` for Winter) and the current room temperature in Celsius. In Summer, temperatures above 28°C trigger `High Cool`, 23°C to 28°C trigger `Eco Cool`, and temperatures below 23°C trigger `Fan Only`. In Winter, temperatures below 16°C trigger `High Heat`, 16°C to 22°C trigger `Eco Heat`, and temperatures above 22°C trigger `Fan Only`.
+
+Determine the active mode for Summer at 26°C and display the recommended target temperature.
+
+**Season and Temperature Rules:**
+- Summer: above 28°C -> `High Cool`
+- Summer: 23°C to 28°C -> `Eco Cool`
+- Summer: below 23°C -> `Fan Only`
+- Winter: below 16°C -> `High Heat`
+- Winter: 16°C to 22°C -> `Eco Heat`
+- Winter: above 22°C -> `Fan Only`
+
+**Sample Input:** Season: `S` (Summer), Room Temp: `26°C`
+
+**Sample Output:**
+```
+Season: Summer | Temp: 26 C -> Mode: Eco Cool
+```
+
+---
+
 ## How to Run
 
 Run each program from the repository root.
@@ -272,6 +305,9 @@ java Day2.hotelroomtariff
 
 javac Day2\overlaprectanglechecker.java
 java Day2.overlaprectanglechecker
+
+javac Day3\energymodeselector.java
+java Day3.energymodeselector
 ```
 
 ## Author

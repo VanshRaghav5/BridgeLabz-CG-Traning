@@ -16,12 +16,14 @@ import java.util.*;
 public class loanapprovalriskscreener {
     public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
+        //Take use input 
         System.out.println("Enter your Score: ");
         int score=sc.nextInt();
         System.out.println("Enter your Income: ");
         int income=sc.nextInt();
         System.out.println("Enter your Debt Ratio: ");
         Double debt=sc.nextDouble();
+        //check score one given conditions and decide for rejection approval on prime 9.0% and standard 11.5% or manual review is required
         String decision=(score<600)?"Loan Decision: Rejected":(score>=750 && debt<=40)?"Loan Decision: Approved (Prime 9.0%)":(score>=600 && score <=749 && debt<=35 && income>=400000)?"Loan Decision: Approved (Standard 11.5%)":"Loan Decision: Manual Review Required";
         System.out.println(decision);
     }
