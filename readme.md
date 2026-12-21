@@ -6,7 +6,7 @@ Daily Java practice from the BridgeLabz CG training program. Each day's folder h
 
 - Language: Java
 - Training Dates: 18 December 2026, 19 December 2026, and 21 December 2026
-- Questions Solved: 9 out of 9 assigned (Day 1: 4 of 4, Day 2: 4 of 4, Day 3: 1 of 1)
+- Questions Solved: 12 out of 12 assigned (Day 1: 4 of 4, Day 2: 4 of 4, Day 3: 4 of 4)
 
 Repository link: [VanshRaghav5/BridgeLabz-CG-Traning](https://github.com/VanshRaghav5/BridgeLabz-CG-Traning)
 
@@ -242,7 +242,7 @@ Zones Overlap: Yes | Overlap Area: 4 sq.m
 
 ## Day 3 — 21 December 2026
 
-Questions solved on this day: 1
+Questions solved on this day: 4
 
 ### 9. Smart Thermostat Seasonal Energy Mode Selector
 
@@ -269,6 +269,80 @@ Determine the active mode for Summer at 26°C and display the recommended target
 **Sample Output:**
 ```
 Season: Summer | Temp: 26 C -> Mode: Eco Cool
+```
+
+### 10. Combined Access Rights Checker
+
+**File:** [Day3/accessrightschecker.java](./Day3/accessrightschecker.java)
+
+Decodes a numeric permission mask and reports View, Edit, and Delete access independently.
+
+**Problem Description:**
+
+At ArchiveVault, compact numeric permission masks encode three rights: 1 means View, 2 means Edit, and 4 means Delete. Permission code 5 combines View and Delete. Test permission code 5 against each right independently and report whether it grants each one.
+
+**Flag Weights:**
+- View: 1
+- Edit: 2
+- Delete: 4
+
+**Sample Input:** Permission Code: `5`
+
+**Sample Output:**
+```
+View: Yes | Edit: No | Delete: Yes
+```
+
+### 11. University Ending Score and Honors Standing Converter
+
+**File:** [Day3/endingscorehonorstandingconverter.java](./Day3/endingscorehonorstandingconverter.java)
+
+Converts three subject marks into a percentage and 10-point score, then determines the academic standing.
+
+**Problem Description:**
+
+At Meridian Institute, the ending standing combines three subject marks out of 100 into a percentage and converts that percentage to a 10-point score. A score of 8.5 or above earns `First Division with Distinction` only when every subject mark is at least 50. A score of 6.0 or above earns `First Division`, a score of 4.0 or above earns `Pass`, and scores below 4.0 or any subject below 40 earn `Fail`.
+
+Evaluate subject marks 92, 88, and 90.
+
+**Standing Rules:**
+- Any subject below 40: `Fail`
+- 10-point score at least 8.5 and every subject at least 50: `First Division with Distinction`
+- 10-point score at least 6.0: `First Division`
+- 10-point score at least 4.0: `Pass`
+- Otherwise: `Fail`
+
+**Sample Input:** Marks: `92, 88, 90`
+
+**Sample Output:**
+```
+Percentage: 90.00% | Score: 9.00/10 | Standing: First Division with Distinction
+```
+
+### 12. Water Supply Meter Tiered Commercial Bill
+
+**File:** [Day3/watersupplybill.java](./Day3/watersupplybill.java)
+
+Calculates a commercial water bill using progressive usage slabs, with a conservation rebate or high-usage levy when applicable.
+
+**Problem Description:**
+
+At CityWater, shops are billed in kiloliters across three progressive slabs: the first 20 kL cost Rs 15 per kL, the next 30 kL cost Rs 28 per kL, and usage above 50 kL costs Rs 42 per kL. Shops using fewer than 15 kL receive a Rs 100 conservation rebate, while shops using more than 60 kL pay a 12% water-stress levy on the usage charge.
+
+Calculate the bill for a restaurant consuming 65 kL.
+
+**Billing Rules:**
+- First 20 kL: Rs 15 per kL
+- Next 30 kL: Rs 28 per kL
+- Above 50 kL: Rs 42 per kL
+- Below 15 kL: deduct Rs 100
+- Above 60 kL: add 12% levy on usage charge
+
+**Sample Input:** Usage: `65 kL`
+
+**Sample Output:**
+```
+Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
 ```
 
 ---
@@ -308,6 +382,15 @@ java Day2.overlaprectanglechecker
 
 javac Day3\energymodeselector.java
 java Day3.energymodeselector
+
+javac Day3\accessrightschecker.java
+java Day3.accessrightschecker
+
+javac Day3\endingscorehonorstandingconverter.java
+java Day3.endingscorehonorstandingconverter
+
+javac Day3\watersupplybill.java
+java Day3.watersupplybill
 ```
 
 ## Author
