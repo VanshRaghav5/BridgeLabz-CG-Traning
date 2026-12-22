@@ -24,15 +24,17 @@ public class accessrightschecker {
         String delete = "No";
         String edit = "No";
         String view = "No";
-
+        //check if user given value greater than 4 if yes than subtract the user given value from 4 and save it in the same variable
         if (code >= 4) {
             delete = "Yes";
             code = code - 4;
         }
+        //now check the new updated value is greater than 2 or not if yes then subtract it again and store 
         if (code >= 2) {
             edit = "Yes";
             code = code - 2;
         }
+        //now check the same for greater than 1 if yes then store
         if (code >= 1) {
             view = "Yes";
             code = code - 1;

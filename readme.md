@@ -5,8 +5,8 @@ Daily Java practice from the BridgeLabz CG training program. Each day's folder h
 ## Repository Overview
 
 - Language: Java
-- Training Dates: 18 December 2026, 19 December 2026, and 21 December 2026
-- Questions Solved: 12 out of 12 assigned (Day 1: 4 of 4, Day 2: 4 of 4, Day 3: 4 of 4)
+- Training Dates: 18 December 2026, 19 December 2026, 21 December 2026, and 22 December 2026
+- Questions Solved: 15 out of 15 assigned (Day 1: 4 of 4, Day 2: 4 of 4, Day 3: 4 of 4, Day 4: 3 of 3)
 
 Repository link: [VanshRaghav5/BridgeLabz-CG-Traning](https://github.com/VanshRaghav5/BridgeLabz-CG-Traning)
 
@@ -347,6 +347,91 @@ Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
 
 ---
 
+## Day 4 — 22 December 2026
+
+Questions solved on this day: 3
+
+### 13. Spiral Clockwise Warehouse Shelf Walk
+
+**File:** [Day4/spiralclockwiseshelfwalk.java](./Day4/spiralclockwiseshelfwalk.java)
+
+Traverses a 3x3 warehouse shelf grid in a clockwise inward spiral.
+
+**Problem Description:**
+
+Inside a 3-by-3 square shelf grid, inventory drone Zippy inspects every bin along a clockwise inward spiral: the top row from left to right, the right column from top to bottom, the bottom row from right to left, and the left column from bottom to top. The boundary values narrow inward until the center cell is visited.
+
+Print the spiral order for `[[1,2,3],[4,5,6],[7,8,9]]`.
+
+**Traversal Rules:**
+- Top row: left to right, then shrink the top boundary
+- Right column: top to bottom, then shrink the right boundary
+- Bottom row: right to left, then shrink the bottom boundary
+- Left column: bottom to top, then shrink the left boundary
+
+**Sample Input:**
+```
+3x3 Grid: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+```
+
+**Sample Output:**
+```
+Spiral Order: [1, 2, 3, 6, 9, 8, 7, 4, 5]
+```
+
+### 14. Train Arrival 24-Hour Time Addition
+
+**File:** [Day4/trainarrivaltimeaddition.java](./Day4/trainarrivaltimeaddition.java)
+
+Adds a travel duration in minutes to a 24-hour departure time and calculates any day rollover.
+
+**Problem Description:**
+
+Station announcer Meera adds a train's travel duration to its departure time to announce the exact arrival clock time. Starting at 22:45 with a 195-minute journey, convert both values to total minutes, calculate the number of full days crossed, and format the remaining arrival time.
+
+**Calculation Rules:**
+- Convert departure time to total minutes: `(hour * 60) + minute`
+- Add the travel duration
+- Divide by 1440 to calculate full days ahead
+- Use the remaining minutes to determine arrival hour and minute
+
+**Sample Input:** Departure: `22:45`, Travel Duration: `195 minutes`
+
+**Sample Output:**
+```
+Arrival Time: 02:00 (+1 day)
+```
+
+### 15. Parcel Delivery Priority Lane Score Assigner
+
+**File:** [Day4/parceldeliverypriority.java](./Day4/parceldeliverypriority.java)
+
+Calculates an additive parcel priority score and assigns an urgency tier.
+
+**Problem Description:**
+
+Before morning dispatch, supervisor Rakesh assigns shipment priority points: fragile adds 40, perishable adds 50, express adds 30, and distance over 200 km adds 20. A score of at least 80 is `Tier-1 Urgent`, a score from 40 to 79 is `Tier-2 Fast`, and a score below 40 is `Tier-3 Standard`.
+
+Evaluate a fragile, express, 250 km parcel that is not perishable.
+
+**Priority Rules:**
+- Fragile: +40 points
+- Perishable: +50 points
+- Express: +30 points
+- Distance over 200 km: +20 points
+- Score >= 80: `Tier-1 Urgent`
+- Score 40-79: `Tier-2 Fast`
+- Score < 40: `Tier-3 Standard`
+
+**Sample Input:** Fragile: `Yes`, Perishable: `No`, Express: `Yes`, Distance: `250 km`
+
+**Sample Output:**
+```
+Priority Score: 90 | Tier: Tier-1 Urgent
+```
+
+---
+
 ## How to Run
 
 Run each program from the repository root.
@@ -391,6 +476,15 @@ java Day3.endingscorehonorstandingconverter
 
 javac Day3\watersupplybill.java
 java Day3.watersupplybill
+
+javac Day4\spiralclockwiseshelfwalk.java
+java Day4.spiralclockwiseshelfwalk
+
+javac Day4\trainarrivaltimeaddition.java
+java Day4.trainarrivaltimeaddition
+
+javac Day4\parceldeliverypriority.java
+java Day4.parceldeliverypriority
 ```
 
 ## Author
