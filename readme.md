@@ -5,8 +5,8 @@ Daily Java practice from the BridgeLabz CG training program. Each day's folder h
 ## Repository Overview
 
 - Language: Java
-- Training Dates: 18 December 2026, 19 December 2026, 21 December 2026, and 22 December 2026
-- Questions Solved: 15 out of 15 assigned (Day 1: 4 of 4, Day 2: 4 of 4, Day 3: 4 of 4, Day 4: 3 of 3)
+- Training Dates: 18 December 2026, 19 December 2026, 21 December 2026, 22 December 2026, and 23 December 2026
+- Questions Solved: 18 out of 18 assigned (Day 1: 4 of 4, Day 2: 4 of 4, Day 3: 4 of 4, Day 4: 3 of 3, Day 5: 3 of 3)
 
 Repository link: [VanshRaghav5/BridgeLabz-CG-Traning](https://github.com/VanshRaghav5/BridgeLabz-CG-Traning)
 
@@ -432,6 +432,93 @@ Priority Score: 90 | Tier: Tier-1 Urgent
 
 ---
 
+## Day 5 — 23 December 2026
+
+Questions solved on this day: 3
+
+### 16. Grid 90-Degree Clockwise Floor Plan Rotator
+
+**File:** [Day5/clockwisefloorplanrotator.java](./Day5/clockwisefloorplanrotator.java)
+
+Rotates a square grid 90 degrees clockwise using a main-diagonal transpose followed by reversal of each row.
+
+**Problem Description:**
+
+Architect Diya rotates a 3-by-3 floor-plan grid exactly 90 degrees clockwise so the top entrance faces right. The grid is first transposed across the main diagonal and then each row is reversed left to right.
+
+**Rotation Rules:**
+- Transpose the grid across the main diagonal
+- Reverse each row from left to right
+- Print the resulting rows
+
+**Sample Input:**
+```
+Original: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+```
+
+**Sample Output:**
+```
+Rotated 90 Clockwise:
+[7, 4, 1]
+[8, 5, 2]
+[9, 6, 3]
+```
+
+### 17. Terrain Map Saddle-Point Lookout Spotter
+
+**File:** [Day5/terrainmapspotter.java](./Day5/terrainmapspotter.java)
+
+Finds a saddle point that is the minimum in its row and the maximum in its column.
+
+**Problem Description:**
+
+Hiker Arjun searches a 3-by-3 elevation grid for a saddle lookout. Each row minimum is checked to determine whether that exact cell is also the maximum value in its column.
+
+**Saddle-Point Rules:**
+- The cell must be the minimum value in its row
+- The cell must be the maximum value in its column
+- Print the value and 1-based row/column position
+
+**Sample Input:**
+```
+Grid: [[3, 7, 8], [9, 11, 13], [15, 16, 17]]
+```
+
+**Sample Output:**
+```
+Saddle Point: 15 at (Row 3, Col 1)
+```
+
+### 18. Number Triangle Pascal Rows Builder
+
+**File:** [Day5/pascalrowbuilder.java](./Day5/pascalrowbuilder.java)
+
+Constructs Pascal's number triangle for a requested number of rows.
+
+**Problem Description:**
+
+Math teacher Anita draws symmetrical rows of Pascal's counting triangle. Every row begins and ends with 1, while each inner value equals the sum of the two values directly above it.
+
+**Triangle Rules:**
+- Every row starts and ends with 1
+- Inner entry `(r, c)` equals `(r-1, c-1) + (r-1, c)`
+
+**Sample Input:**
+```
+Rows: 5
+```
+
+**Sample Output:**
+```
+1
+1 1
+1 2 1
+1 3 3 1
+1 4 6 4 1
+```
+
+---
+
 ## How to Run
 
 Run each program from the repository root.
@@ -485,6 +572,15 @@ java Day4.trainarrivaltimeaddition
 
 javac Day4\parceldeliverypriority.java
 java Day4.parceldeliverypriority
+
+javac Day5\clockwisefloorplanrotator.java
+java Day5.clockwisefloorplanrotator
+
+javac Day5\terrainmapspotter.java
+java Day5.terrainmapspotter
+
+javac Day5\pascalrowbuilder.java
+java Day5.pascalrowbuilder
 ```
 
 ## Author
