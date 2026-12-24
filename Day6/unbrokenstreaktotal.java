@@ -55,6 +55,6 @@ import java.util.*;
             int bestTotal = tracker.findBestStreakTotal(dailyProfits);
 
             System.out.println("Best Unbroken Streak Total: " + bestTotal);
-            sc.close();
+        
         }
 }
