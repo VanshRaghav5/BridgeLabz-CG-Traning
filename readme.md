@@ -5,8 +5,8 @@ Daily Java practice from the BridgeLabz CG training program. Each day's folder h
 ## Repository Overview
 
 - Language: Java
-- Training Dates: 18 December 2026, 19 December 2026, 21 December 2026, 22 December 2026, and 23 December 2026
-- Questions Solved: 18 out of 18 assigned (Day 1: 4 of 4, Day 2: 4 of 4, Day 3: 4 of 4, Day 4: 3 of 3, Day 5: 3 of 3)
+- Training Dates: 18 December 2026, 19 December 2026, 21 December 2026, 22 December 2026, 23 December 2026, and 24 December 2026
+- Questions Solved: 23 out of 23 assigned (Day 1: 4 of 4, Day 2: 4 of 4, Day 3: 4 of 4, Day 4: 3 of 3, Day 5: 3 of 3, Day 6: 5 of 5)
 
 Repository link: [VanshRaghav5/BridgeLabz-CG-Traning](https://github.com/VanshRaghav5/BridgeLabz-CG-Traning)
 
@@ -519,6 +519,144 @@ Rows: 5
 
 ---
 
+## Day 6 — 24 December 2026
+
+Questions solved on this day: 5
+
+### 19. Daily Profit Best Unbroken Streak Total
+
+**File:** [Day6/unbrokenstreaktotal.java](./Day6/unbrokenstreaktotal.java)
+
+Finds the largest sum across any contiguous run of daily profit/loss values using a running streak and an all-time peak.
+
+**Problem Description:**
+
+Shop owner Harish records daily net profit/loss across 8 bumpy days: `[-2, 1, -3, 4, -1, 2, 1, -5]` hundreds. He wants the highest combined total earned across any single unbroken run of consecutive days.
+
+**Streak Rules:**
+- Extend or restart: choose the current day alone or the running streak plus the current day
+- Track the maximum streak total seen
+
+**Sample Input:**
+```
+Daily Profit/Loss: [-2, 1, -3, 4, -1, 2, 1, -5]
+```
+
+**Sample Output:**
+```
+Best Unbroken Streak Total: 6
+```
+
+### 20. Grid Row-Zero Cleaner
+
+**File:** [Day6/gridrowcleaner.java](./Day6/gridrowcleaner.java)
+
+Zeros every row and column containing an original zero in a grid using separate recording and cleaning passes.
+
+**Problem Description:**
+
+At GridLogic, a status sheet flags failed sectors with 0. Whenever an original 0 appears, its entire row and column must become zero without a cascading pass changing the original marker set.
+
+**Two-Pass Rules:**
+- Record all rows containing an original 0
+- Record all columns containing an original 0
+- Apply zeroing in a second pass
+
+**Sample Input:**
+```
+Grid: [[1, 1, 1], [1, 0, 1], [1, 1, 1]]
+```
+
+**Sample Output:**
+```
+[1, 0, 1]
+[0, 0, 0]
+[1, 0, 1]
+```
+
+### 21. Stock Price Single Buy-Then-Sell Best Profit
+
+**File:** [Day6/stockbestprofit.java](./Day6/stockbestprofit.java)
+
+Finds the maximum profit from one buy followed by one later sell, also reporting the selected buying and selling prices.
+
+**Problem Description:**
+
+Investor Neha reviews daily share prices and may buy on one day and sell strictly later. The solution tracks the lowest buying price seen and compares every later day's potential profit.
+
+**Trading Rules:**
+- The sell must occur after the buy
+- Update the minimum price before calculating later profits
+- Return zero profit when no profitable trade exists
+
+**Sample Input:**
+```
+Daily Prices (Rs): [70, 15, 50, 30, 65, 40]
+```
+
+**Sample Output:**
+```
+Best Trade Profit: Rs 50 (Buy @ Rs 15, Sell @ Rs 65)
+```
+
+### 22. Number Line Longest Consecutive Run Spotter
+
+**File:** [Day6/longestconsecutiverun.java](./Day6/longestconsecutiverun.java)
+
+Sorts badge numbers and counts the longest consecutive whole-number run while ignoring duplicate values.
+
+**Problem Description:**
+
+Race coordinator Vikram receives mixed finish-badge numbers and needs the length of the longest consecutive sequence. Duplicate badges do not break or expand a streak.
+
+**Run Rules:**
+- Sort or inspect the numbers in increasing order
+- Ignore duplicate values
+- Count only consecutive `value + 1` steps
+
+**Sample Input:**
+```
+Badge Numbers: [100, 4, 200, 1, 3, 2]
+```
+
+**Sample Output:**
+```
+Longest Consecutive Run Length: 4
+```
+
+### 23. Hollow Symmetrical Diamond Star Frame Printer
+
+**File:** [Day6/hollowdiamondprinter.java](./Day6/hollowdiamondprinter.java)
+
+Prints a centered hollow diamond whose upper and lower halves mirror around the widest row.
+
+**Problem Description:**
+
+Craft fair designer Maya stencils a 7-row symmetrical hollow diamond. It widens from the top to the middle row and then mirrors back to a single star.
+
+**Diamond Rules:**
+- Half-height `4` produces 7 rows
+- Print a star at the left and right borders
+- Leave the inner cells blank
+
+**Sample Input:**
+```
+Half Height: 4
+```
+
+**Sample Output:**
+```
+   *
+  * *
+ *   *
+*     *
+ *   *
+  * *
+   *
+```
+
+---
+
 ## How to Run
 
 Run each program from the repository root.
@@ -581,6 +719,21 @@ java Day5.terrainmapspotter
 
 javac Day5\pascalrowbuilder.java
 java Day5.pascalrowbuilder
+
+javac Day6\unbrokenstreaktotal.java
+java Day6.unbrokenstreaktotal
+
+javac Day6\gridrowcleaner.java
+java Day6.gridrowcleaner
+
+javac Day6\stockbestprofit.java
+java Day6.stockbestprofit
+
+javac Day6\longestconsecutiverun.java
+java Day6.longestconsecutiverun
+
+javac Day6\hollowdiamondprinter.java
+java Day6.hollowdiamondprinter
 ```
 
 ## Author
