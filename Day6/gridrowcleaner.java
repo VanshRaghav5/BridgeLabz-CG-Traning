@@ -19,11 +19,6 @@ Sample Output
 [1, 0, 1] */
 import java.util.*;
 
-/*
- * 6. Grid Row-Zero Cleaner (Without Chain Reaction)
- * Uses a two-pass approach with boolean marker arrays to zero out rows and columns
- * containing an original 0 without cascading.
- */
 public class gridrowcleaner {
 
     // Non-static method following camelCase naming convention
@@ -31,7 +26,7 @@ public class gridrowcleaner {
         boolean[] zeroRow = new boolean[rows];
         boolean[] zeroCol = new boolean[cols];
 
-        // Pass 1: Record which rows and columns contain an original 0
+        // Record which rows and columns contain an original 0
         for (int r = 0; r < rows; r++) {
             for (int c = 0; c < cols; c++) {
                 if (grid[r][c] == 0) {
@@ -41,7 +36,7 @@ public class gridrowcleaner {
             }
         }
 
-        // Pass 2: Set cells to 0 if their row or column was flagged
+        //Set cells to 0 if their row or column was flagged
         for (int r = 0; r < rows; r++) {
             for (int c = 0; c < cols; c++) {
                 if (zeroRow[r] || zeroCol[c]) {

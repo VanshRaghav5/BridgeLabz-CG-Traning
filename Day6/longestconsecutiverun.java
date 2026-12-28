@@ -1,8 +1,5 @@
 package Day6;
 
-import java.util.Arrays;
-import java.util.Scanner;
-
 /*22. Number Line Longest Consecutive Run Spotter
 Scenario
 Race coordinator Vikram receives mixed finish-badge numbers ([100, 4, 200, 1, 3, 2]) and looks for the length of the longest consecutive whole-number run (here 1, 2, 3, 4 gives length 4).
@@ -20,6 +17,7 @@ Sample Output
 
 Longest Consecutive Run Length: 4
  */
+import java.util.*;
 public class longestconsecutiverun {
 
     // Non-static method following camelCase naming convention

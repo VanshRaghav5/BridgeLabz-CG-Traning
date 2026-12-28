@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 /*21. Stock Price Single Buy-Then-Sell Best Profit
 Scenario
-Investor Ne7ha reviews daily share prices across 6 trading days ([70, 15, 50, 30, 65, 40]). She may buy on one day and sell strictly on a later day to earn the largest single-trade profit possible (or 0 if prices only drop).
+Investor Neha reviews daily share prices across 6 trading days ([70, 15, 50, 30, 65, 40]). She may buy on one day and sell strictly on a later day to earn the largest single-trade profit possible (or 0 if prices only drop).
 Track the lowest buying price seen so far as you step forward and compare today's potential sale profit against the best seen.
 1. Buy Before Sell: Always update minimum price seen strictly up to today.
 2. Output: Print best profit and buy/sell prices.

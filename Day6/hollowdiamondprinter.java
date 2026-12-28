@@ -1,7 +1,4 @@
 package Day6;
-
-import java.util.Scanner;
-
 /*23. Hollow Symmetrical Diamond Star Frame Printer
 Scenario
 Craft fair designer Maya stencils a neat 7-row symmetrical hollow diamond using '*' edges and blank inner spaces—widening from Row 1 to Row 4, then mirroring cleanly back down to Row 7.
@@ -15,19 +12,20 @@ Half Height: 4 (Total 7 rows)
 Sample Output
    *   * *  *   * *     *  *   *   * *    *
  */
+import java.util.*;
 public class hollowdiamondprinter {
 
     // Helper method to print a single row of the hollow diamond
     private void printRow(int row, int halfHeight) {
-        // 1. Print leading spaces to center the row
+        //  Print leading spaces to center the row
         for (int s = 0; s < halfHeight - row; s++) {
             System.out.print(" ");
         }
 
-        // 2. Print left border star
+        //  Print left border star
         System.out.print("*");
 
-        // 3. For rows past the tip (row > 1), print hollow inner spaces and right border star
+        //For rows past the tip (row > 1), print hollow inner spaces and right border star
         if (row > 1) {
             int innerSpaces = 2 * row - 3;
             for (int s = 0; s < innerSpaces; s++) {
